@@ -1,0 +1,18 @@
+# Andreas Patinas - drpackman.xyz
+
+> Portfolio and build log of Andreas Patinas, a product builder in Aalborg, Denmark. Bilingual site (English/Danish, language toggle on every page).
+
+## Pages
+
+- [Home](https://drpackman.xyz/): selected work, Linux lab, client logo work, contact
+- [Blog](https://drpackman.xyz/blog.html): build logs and field notes from his own projects
+
+## Articles (HTML, markdown mirrors at the same path with .md)
+
+- [My home lab, run like an organization](https://drpackman.xyz/home-lab-managed-ubuntu.html): The rules: it costs nothing, installs are automated from one profile, the machines are managed centrally the way a company would manage them, and Ubuntu's own tools are used where they exist.
+- [Diskless Linux Mint: one desktop that boots from my home network](https://drpackman.xyz/diskless-mint-netboot.html): I have an old Dell OptiPlex standing in another room, and I want a full Linux desktop on it without installing anything on the machine itself.
+- [Cloud gaming, game by game: renting your own GPU vs the official services](https://drpackman.xyz/cloud-gaming-rented-gpu.html): I wanted to play modern games without owning a gaming PC.
+- [How I make AI documentaries for Past Forward](https://drpackman.xyz/past-forward-ai-documentaries.html): Past Forward is my YouTube channel for short, fact-checked documentaries about the machinery of history.
+- [Turning my wardrobe into an AI outfit planner](https://drpackman.xyz/wardrobe-ai-outfit-planner.html): On 29 October I asked my AI assistant for a clothing inventory: I send photos of all my clothes plus a full-body photo, and it puts together outfit combinations.
+- [Installing Better xCloud on my Android TV](https://drpackman.xyz/better-xcloud-android-tv.html): The Mi Box S from my last post had another task tonight: install Better xCloud, the Android app for Xbox Cloud Gaming, and get it signed in.
+- [Giving an AI assistant access to my Android TV](https://drpackman.xyz/android-tv-adb-access.html): An app on my Mi Box S kept closing a few seconds after it opened.
