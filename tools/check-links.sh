@@ -3,6 +3,8 @@
 # Usage: tools/check-links.sh   (run from repo root)
 set -u
 fail=0
+# Design floor first (offline, deterministic): pairs, contrast, text size, labels, focus, motion.
+if command -v node >/dev/null 2>&1; then node tools/design-check.mjs || fail=1; else echo "FAIL design check needs node"; fail=1; fi
 UA='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36'
 for f in *.html; do
   grep -oE 'href="[^"]+"' "$f" | sed 's/href="//; s/"$//' | while read -r url; do
