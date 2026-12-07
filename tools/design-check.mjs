@@ -61,7 +61,8 @@ for (const file of readdirSync('.').filter((f) => f.endsWith('.html')).sort()) {
   for (const m of html.matchAll(/<span class="(tag|badge)[^"]*"[^>]*>([^<]*)</g)) if (/[A-Z]{2}/.test(m[2]) && !/[a-z]/.test(m[2]) && m[2].length > 4) fail(file, `[caps] ${m[1]} label typed in capitals: "${m[2]}"`);
 
   // Template punctuation: meta strings joined by two or more middle dots.
-  for (const m of html.matchAll(/(?:data-en|data-da)="([^"]*)"|>([^<]+)</g)) { const text = m[1] ?? m[2]; if ((text.match(/ · /g) || []).length >= 2) fail(file, `[copy] middle-dot joined string: "${text.slice(0, 50)}"`); }
+  const body = html.replace(/<(style|script)\b[\s\S]*?<\/\1>/g, '');
+  for (const m of body.matchAll(/(?:data-en|data-da)="([^"]*)"|>([^<]+)</g)) { const text = m[1] ?? m[2]; if ((text.match(/ · /g) || []).length >= 2) fail(file, `[copy] middle-dot joined string: "${text.slice(0, 50)}"`); }
 
   // Focus, overflow, tap targets, motion.
   if (!/:focus-visible\{outline:[3-9]px solid/.test(css)) fail(file, '[focus] no 3px :focus-visible outline rule');
