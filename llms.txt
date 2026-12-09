@@ -9,6 +9,7 @@
 
 ## Articles (HTML, markdown mirrors at the same path with .md)
 
+- [Week 50 status: what is running and what is paused](https://drpackman.xyz/week-50-2026-status.html): A short status on my projects in week 50, 2026: Jobseekers.dk live with 1,400+ users, Nordsvar paused, the automated weekly Jobmarkedet i tal series, the home lab, and the work I am open to.
 - [My home lab, run like an organization](https://drpackman.xyz/home-lab-managed-ubuntu.html): The rules: it costs nothing, installs are automated from one profile, the machines are managed centrally the way a company would manage them, and Ubuntu's own tools are used where they exist.
 - [Diskless Linux Mint: one desktop that boots from my home network](https://drpackman.xyz/diskless-mint-netboot.html): I have an old Dell OptiPlex standing in another room, and I want a full Linux desktop on it without installing anything on the machine itself.
 - [Cloud gaming, game by game: renting your own GPU vs the official services](https://drpackman.xyz/cloud-gaming-rented-gpu.html): I wanted to play modern games without owning a gaming PC.
