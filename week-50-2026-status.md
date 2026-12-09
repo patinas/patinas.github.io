@@ -1,6 +1,6 @@
 # Week 50 status: what is running and what is paused
 
-9 December 2026 · 3 min read · Jobseekers, Nordsvar, YouTube, home lab
+10 December 2026 · 3 min read · Jobseekers, Nordsvar, YouTube, home lab
 
 ## Jobseekers.dk is live
 
